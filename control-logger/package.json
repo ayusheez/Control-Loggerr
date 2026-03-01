@@ -1,0 +1,16 @@
+{
+  "name": "control-logger",
+  "version": "1.0.0",
+  "description": "A flexible, environment-aware JavaScript logger with transports, child loggers, and log history.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "build": "esbuild src/logger.js --bundle --platform=browser --outfile=dist/logger.js"
+  },
+  "keywords": ["logger", "logging", "debug", "console", "transport"],
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "esbuild": "^0.20.0"
+  }
+}
